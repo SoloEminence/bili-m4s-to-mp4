@@ -1,0 +1,15 @@
+{
+  "name": "bili-m4s-to-mp4",
+  "version": "1.0.0",
+  "description": "Merge Bilibili cache files (video.m4s + audio.m4s) into one MP4 with sound. No ffmpeg, no re-encoding. Works in Node and the browser.",
+  "type": "module",
+  "bin": { "bili-m4s-to-mp4": "cli.js" },
+  "exports": "./lib/m4s.js",
+  "files": ["cli.js", "lib"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["bilibili", "m4s", "mp4", "bilibili-downloader", "bilibili-cache", "merge", "dash", "fmp4"],
+  "repository": "github:SoloEminence/bili-m4s-to-mp4",
+  "homepage": "https://bilivideodownloader.com/bilibili-m4s-to-mp4",
+  "license": "MIT"
+}
